@@ -1,0 +1,7 @@
+# 域名列表示例（脱敏）。复制为 domains.txt 后，把 example.* 替换成你自己的已授权测试目标。
+# 每行一个：可直接写域名，也可写 host:port 或完整 http(s):// 地址；以 # 开头的行和空行会被忽略。
+example.com
+www.example.com
+https://app.example.com
+http://admin.example.org:8080
+https://portal.example.net:8443

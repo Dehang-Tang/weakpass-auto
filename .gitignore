@@ -1,0 +1,20 @@
+# Python 缓存（.pyc 内含本机源文件路径）
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 运行产物：包含测试目标域名、登录接口与测试结果，按需取消忽略
+weakpass_browser_results.csv
+discovered_login_apis.json
+
+# 真实测试目标列表；仓库中只提交脱敏示例 domains.example.txt
+domains.txt
+
+# 本地环境与编辑器
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
